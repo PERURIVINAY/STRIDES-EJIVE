@@ -1,0 +1,38 @@
+:root {
+  /* Surface & Border Tokens */
+  --bg-primary: #050811;
+  --bg-secondary: #0a101f;
+  --glass-bg: rgba(13, 20, 38, 0.74);
+  --glass-bg-strong: rgba(8, 13, 26, 0.95);
+  --glass-border: rgba(56, 189, 248, 0.18);
+  --glass-border-hover: rgba(0, 240, 255, 0.52);
+
+  /* Accent Tokens */
+  --cyan: #00f0ff;
+  --cyan-dim: rgba(0, 240, 255, 0.13);
+  --violet: #8b5cf6;
+  --violet-dim: rgba(139, 92, 246, 0.16);
+  --gold: #fbbf24;
+  --gold-dim: rgba(251, 191, 36, 0.14);
+
+  /* Text Tokens */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Radii, Shadows & Motion */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 22px 55px rgba(0, 0, 0, 0.58);
+  --shadow-cyan: 0 0 30px rgba(0, 240, 255, 0.22);
+  --container-max: 1220px;
+  --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

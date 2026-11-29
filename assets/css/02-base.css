@@ -1,0 +1,255 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+section[id] {
+  scroll-margin-top: 6.25rem;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+}
+
+.text-cyan { color: var(--cyan); }
+.text-violet { color: #a78bfa; }
+.mono { font-family: var(--font-mono); }
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--cyan) 0%, #38bdf8 48%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.38rem 0.8rem;
+  border-radius: var(--radius-pill);
+}
+
+.badge--cyan {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+  border: 1px solid rgba(0, 240, 255, 0.32);
+}
+
+.badge--violet {
+  background: var(--violet-dim);
+  color: #ddd6fe;
+  border: 1px solid rgba(139, 92, 246, 0.38);
+}
+
+/* Base Button */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.8rem 1.45rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn--sm {
+  padding: 0.56rem 1rem;
+  font-size: 0.82rem;
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--cyan), #38bdf8);
+  color: #030712;
+  box-shadow: 0 0 24px rgba(0, 240, 255, 0.24);
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 34px rgba(0, 240, 255, 0.46);
+}
+
+.btn--glass {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  border-color: var(--glass-border);
+}
+
+.btn--glass:hover {
+  border-color: var(--cyan);
+  background: var(--cyan-dim);
+}
+
+/* Green WhatsApp Button in Details Card */
+.btn--wa-solid {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #04150a;
+  border: 1px solid rgba(74, 222, 128, 0.65);
+  box-shadow: 0 0 22px rgba(34, 197, 94, 0.28);
+}
+
+.btn--wa-solid:hover {
+  background: linear-gradient(135deg, #4ade80, #22c55e);
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.48);
+}
+
+/* Classy Sharp Chamfered Buttons for Event Cards */
+.btn--sharp-details {
+  position: relative;
+  border-radius: 3px;
+  clip-path: polygon(10px 0%, 100% 0%, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0% 100%, 0% 10px);
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.2), rgba(56, 189, 248, 0.08));
+  color: var(--cyan);
+  border: 1px solid rgba(0, 240, 255, 0.55);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.65rem 0.9rem;
+}
+
+.btn--sharp-details:hover {
+  background: var(--cyan);
+  color: #040914;
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.42);
+  transform: translateY(-2px);
+}
+
+.btn--sharp-wa {
+  position: relative;
+  border-radius: 3px;
+  clip-path: polygon(10px 0%, 100% 0%, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0% 100%, 0% 10px);
+  background: rgba(34, 197, 94, 0.14);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.55);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.65rem 0.9rem;
+}
+
+.btn--sharp-wa:hover {
+  background: #22c55e;
+  color: #031409;
+  box-shadow: 0 0 22px rgba(34, 197, 94, 0.42);
+  transform: translateY(-2px);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--cyan);
+  letter-spacing: 0.14em;
+  margin-bottom: 0.55rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin-bottom: 0.75rem;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+}
+
+.poster-frame--16-9 {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #0b1120;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.poster-frame--16-9 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.poster-frame--16-9:hover img {
+  transform: scale(1.03);
+}
+
+.poster-frame__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(5, 8, 17, 0.85), transparent 58%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 0.75rem;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.poster-frame--16-9:hover .poster-frame__overlay {
+  opacity: 1;
+}
+
+.poster-frame__hint {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  background: rgba(5, 8, 17, 0.9);
+  color: var(--cyan);
+  border: 1px solid var(--glass-border-hover);
+  padding: 0.32rem 0.7rem;
+  border-radius: var(--radius-pill);
+}

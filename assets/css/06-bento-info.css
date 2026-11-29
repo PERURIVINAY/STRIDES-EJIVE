@@ -1,0 +1,295 @@
+/* HOD Spotlight Section (Directly after the 3 events) */
+.leadership-section {
+  padding: 4.25rem 0 2.5rem;
+}
+
+.hod-card {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.85rem 2rem;
+  border-radius: var(--radius-lg);
+  border-top: 3px solid var(--gold);
+  background: linear-gradient(155deg, rgba(16, 24, 46, 0.88), rgba(9, 14, 28, 0.94));
+  box-shadow: var(--shadow-card);
+}
+
+.hod-card__avatar {
+  width: 124px;
+  height: 124px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--cyan), var(--gold));
+  box-shadow: 0 0 28px rgba(0, 240, 255, 0.25);
+}
+
+.hod-card__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  background: #0b1120;
+}
+
+.hod-card__fallback {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #0b1326;
+  color: var(--cyan);
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 700;
+  display: none;
+  place-items: center;
+}
+
+.hod-card__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35rem;
+}
+
+.hod-card__name {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+}
+
+.hod-card__designation {
+  color: var(--cyan);
+  font-weight: 600;
+  font-size: 0.98rem;
+  margin-bottom: 0.45rem;
+}
+
+.hod-card__dept {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* About Us Section */
+.about-section {
+  padding: 2.5rem 0 3.5rem;
+}
+
+.about-card {
+  padding: 2.4rem;
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--cyan);
+  background: linear-gradient(145deg, rgba(14, 22, 42, 0.86), rgba(8, 13, 26, 0.94));
+  box-shadow: var(--shadow-card);
+}
+
+.about-card__header {
+  margin-bottom: 1.25rem;
+}
+
+.about-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+  letter-spacing: -0.025em;
+  margin-top: 0.65rem;
+}
+
+.about-card__text {
+  color: var(--text-primary);
+  font-size: 1.06rem;
+  line-height: 1.8;
+  max-width: 920px;
+  margin-bottom: 1.85rem;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.about-pill {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+}
+
+.about-pill__num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--cyan);
+}
+
+.about-pill__label {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* Coordinator Committee Section */
+.bento-section {
+  padding: 2.5rem 0 3.5rem;
+}
+
+.all-coordinators-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+
+.contact-card {
+  padding: 1.5rem;
+  border-top: 2px solid var(--cyan);
+}
+
+.contact-card__role {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.contact-person {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.contact-person:last-child {
+  border-bottom: none;
+}
+
+.contact-person__name {
+  font-weight: 700;
+  font-size: 0.96rem;
+}
+
+.contact-person__sub {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* Contact and Event Info Section */
+.contact-info-section {
+  padding: 2rem 0 5.5rem;
+}
+
+.info-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.info-box {
+  padding: 1.6rem;
+  transition: var(--transition);
+}
+
+.info-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--glass-border-hover);
+}
+
+.info-box--cyan { border-top: 3px solid var(--cyan); }
+.info-box--violet { border-top: 3px solid var(--violet); }
+.info-box--gold { border-top: 3px solid var(--gold); }
+
+.info-box__label {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--cyan);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+.info-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  margin-bottom: 0.7rem;
+}
+
+.info-box__text {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.68;
+}
+
+.coord-phone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.coord-phone-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.coord-phone-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.coord-phone-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.coord-phone-link {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+.coord-phone-link:hover {
+  text-decoration: underline;
+}
+
+/* Sequential Vertical Stack on Mobile Devices */
+@media (max-width: 768px) {
+  .leadership-section,
+  .about-section,
+  .bento-section,
+  .contact-info-section {
+    padding: 2.25rem 0;
+  }
+
+  .all-coordinators-grid,
+  .info-hub-grid,
+  .about-highlights {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .hod-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem 1.25rem;
+    gap: 1.1rem;
+  }
+
+  .hod-card__avatar {
+    width: 104px;
+    height: 104px;
+  }
+
+  .about-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .info-box:hover {
+    transform: none;
+  }
+}

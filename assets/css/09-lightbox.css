@@ -1,0 +1,66 @@
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(2, 4, 10, 0.96);
+  backdrop-filter: blur(10px);
+  display: none;
+  flex-direction: column;
+}
+
+.lightbox-backdrop.is-open {
+  display: flex;
+}
+
+.lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  background: rgba(8, 13, 26, 0.94);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.lightbox-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.lightbox-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lightbox-controls .modal-close {
+  position: static;
+}
+
+.lightbox-stage {
+  flex: 1;
+  overflow: auto;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  cursor: zoom-in;
+}
+
+.lightbox-stage img {
+  max-width: 92vw;
+  max-height: 82vh;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 24px 65px rgba(0, 0, 0, 0.85);
+  transition: width 0.25s ease;
+}
+
+.lightbox-stage.is-zoomed {
+  cursor: zoom-out;
+}
+
+.lightbox-stage.is-zoomed img {
+  max-width: none;
+  max-height: none;
+  width: 155vw;
+}

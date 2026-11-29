@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>e-JIVE 2K27 | STRIDES &amp; PATHUB — Dept. of ECE, Pragati University</title>
+  <meta name="description" content="e-JIVE 2K27 technical symposium organized by the Department of Electronics & Communication Engineering under STRIDES & PATHUB at Pragati University on Jan 8 & 9, 2027." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/01-variables.css" />
+  <link rel="stylesheet" href="assets/css/01b-motion-bg.css" />
+  <link rel="stylesheet" href="assets/css/02-base.css" />
+  <link rel="stylesheet" href="assets/css/03-navbar.css" />
+  <link rel="stylesheet" href="assets/css/04-hero.css" />
+  <link rel="stylesheet" href="assets/css/05-events.css" />
+  <link rel="stylesheet" href="assets/css/06-bento-info.css" />
+  <link rel="stylesheet" href="assets/css/07-footer.css" />
+  <link rel="stylesheet" href="assets/css/08-event-modal.css" />
+  <link rel="stylesheet" href="assets/css/09-lightbox.css" />
+  <link rel="stylesheet" href="assets/css/10-link-popup.css" />
+</head>
+<body>
+  <!-- Continuous Motion Background Layers -->
+  <div class="motion-stage" aria-hidden="true">
+    <div class="motion-grid"></div>
+    <div class="motion-sweep"></div>
+    <canvas id="signalCanvas"></canvas>
+  </div>
+  <div class="glow-orb glow-orb--cyan" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb--violet" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass-panel">
+      <a href="#top" class="navbar__brand">
+        <span class="brand-pulse" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="22" height="22" fill="none">
+            <path
+              d="M3 18H9L12.5 8L18 28L23.5 11L27 18H33"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <div class="navbar__title-group">
+          <span class="navbar__eyebrow">ECE • STRIDES • PATHUB</span>
+          <span class="navbar__title">e-JIVE <span class="text-cyan">2K27</span></span>
+        </div>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#events">e-JIVE 2K27</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#coordinators">Coordinators</a></li>
+        <li><a href="#contact-info">Contact &amp; Info</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="#events" class="btn btn--primary btn--sm">Explore Events</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero Section (Poster displays FIRST on mobile) -->
+    <section class="hero container">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__badges">
+            <span class="badge badge--cyan">PRAGATI UNIVERSITY </span>
+            <span class="badge badge--violet">JAN 8 &amp; 9, 2027 • ECE BLOCK</span>
+          </div>
+
+          <p class="hero__dept">DEPARTMENT OF ELECTRONICS &amp; COMMUNICATION ENGINEERING</p>
+          <h1 class="hero__title">
+            e-JIVE <span class="gradient-text">2K27</span>
+          </h1>
+          <p class="hero__subtitle">
+            Exploring the technology frontiers under <strong>STRIDES</strong> &amp; <strong>PATHUB</strong>. Join two days of innovation across AI video creation, technical PPT presentations, and live project expos.
+          </p>
+
+          <div class="countdown" id="countdown" aria-label="Countdown to e-JIVE 2K27">
+            <div class="countdown__item glass-panel">
+              <span class="countdown__num" id="cd-days">00</span>
+              <span class="countdown__label">DAYS</span>
+            </div>
+            <div class="countdown__item glass-panel">
+              <span class="countdown__num" id="cd-hours">00</span>
+              <span class="countdown__label">HOURS</span>
+            </div>
+            <div class="countdown__item glass-panel">
+              <span class="countdown__num" id="cd-mins">00</span>
+              <span class="countdown__label">MINS</span>
+            </div>
+            <div class="countdown__item glass-panel">
+              <span class="countdown__num" id="cd-secs">00</span>
+              <span class="countdown__label">SECS</span>
+            </div>
+          </div>
+
+          <div class="hero__cta-row">
+            <a href="#events" class="btn btn--primary">Explore Events of e-JIVE</a>
+            <button
+              type="button"
+              class="btn btn--glass"
+              data-lightbox-src="assets/images/posters/main-ejive-2k27.jpg"
+              data-lightbox-title="e-JIVE 2K27 Official Symposium Poster"
+            >
+              🔍 Full Poster &amp; QR
+            </button>
+          </div>
+        </div>
+
+        <!-- Creative Frameless-Glow Main Poster Showcase -->
+        <div class="hero__poster-stage">
+          <div class="poster-aurora" aria-hidden="true"></div>
+          <div class="poster-holo-frame">
+            <span class="holo-corner holo-corner--tl" aria-hidden="true"></span>
+            <span class="holo-corner holo-corner--tr" aria-hidden="true"></span>
+            <span class="holo-corner holo-corner--bl" aria-hidden="true"></span>
+            <span class="holo-corner holo-corner--br" aria-hidden="true"></span>
+
+            <div
+              class="poster-frame poster-frame--16-9"
+              data-lightbox-src="assets/images/posters/main-ejive-2k27.jpg"
+              data-lightbox-title="e-JIVE 2K27 Official Symposium Poster"
+            >
+              <img src="assets/images/posters/main-ejive-2k27.jpg" alt="e-JIVE 2K27 Main Poster" />
+              <div class="poster-frame__overlay">
+                <span class="poster-frame__hint">🔍 Zoom Poster &amp; Scan QR</span>
+              </div>
+            </div>
+
+            <div class="poster-holo-caption">
+              <span>📅 8th &amp; 9th January 2027</span>
+              <span class="poster-holo-tag">OFFICIAL SYMPOSIUM POSTER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. e-JIVE 2K27 Events Section -->
+    <section class="events-section container" id="events">
+      <div class="section-header">
+        <span class="section-eyebrow">STRIDES • PATHUB • DEPT. OF ECE</span>
+        <h2 class="section-title"><span class="text-cyan">e-JIVE 2K27</span></h2>
+        <p class="section-desc">
+          Check When &amp; Where for each event, open Details to view the poster, guidelines, outcomes, coordinators, and registration, or join the event WhatsApp group.
+        </p>
+      </div>
+
+      <div class="events-grid" id="eventsGrid"></div>
+    </section>
+
+    <!-- 3. HOD Details Section (Right after the 3 events) -->
+    <section class="leadership-section container" id="leadership">
+      <div class="section-header">
+        <span class="section-eyebrow">DEPARTMENT OF ECE</span>
+        <h2 class="section-title">Head of the <span class="text-cyan">Department</span></h2>
+      </div>
+
+      <div id="hodSpotlight"></div>
+    </section>
+
+    <!-- 4. About Us Section (Right after HOD details) -->
+    <section class="about-section container" id="about">
+      <div class="about-card glass-panel">
+        <div class="about-card__header">
+          <span class="badge badge--cyan">ABOUT US • 3RD YEAR ECE TEAM</span>
+          <h2 class="about-card__title">Bringing <span class="gradient-text">e-JIVE 2K27</span> to Life</h2>
+        </div>
+
+        <p class="about-card__text">
+          We are the third-year team of Pragati, bringing you E-Jive – a celebration of technology, creativity, and innovation! Designed for second- and third-year students, E-Jive is all about exploring ideas, showcasing talents, embracing challenges, and creating unforgettable experiences. Two days, endless possibilities – let's think big, create boldly, and make our mark on the 8th &amp; 9th!
+        </p>
+
+        <div class="about-highlights">
+          <div class="about-pill">
+            <span class="about-pill__num">02</span>
+            <span class="about-pill__label">Days of Innovation (Jan 8 &amp; 9)</span>
+          </div>
+          <div class="about-pill">
+            <span class="about-pill__num">2nd &amp; 3rd</span>
+            <span class="about-pill__label">Year Student Spotlight</span>
+          </div>
+          <div class="about-pill">
+            <span class="about-pill__num">03</span>
+            <span class="about-pill__label">Flagship ECE Arenas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Faculty & Student Coordinators Committee -->
+    <section class="bento-section container" id="coordinators">
+      <div class="section-header">
+        <span class="section-eyebrow">ORGANIZING COMMITTEE</span>
+        <h2 class="section-title">Coordinator <span class="text-violet">Committee</span></h2>
+        <p class="section-desc">
+          Faculty and student coordinators leading e-JIVE 2K27 under STRIDES &amp; PATHUB.
+        </p>
+      </div>
+
+      <div class="all-coordinators-grid" id="allCoordinatorsGrid"></div>
+    </section>
+
+    <!-- 6. Contact and Event Info Section (After Coordinator Committee) -->
+    <section class="contact-info-section container" id="contact-info">
+      <div class="section-header">
+        <span class="section-eyebrow">DESK &amp; LOGISTICS</span>
+        <h2 class="section-title">Contact and <span class="text-cyan">Event Info</span></h2>
+      </div>
+
+      <div class="info-hub-grid">
+        <div class="info-box glass-panel info-box--cyan">
+          <span class="info-box__label">EVENT COORDINATOR</span>
+          <h3>Student Co-ordinators</h3>
+          <div class="coord-phone-list">
+            <div class="coord-phone-item">
+              <span class="coord-phone-name">Ch. Jayaram</span>
+              <a href="tel:+919391575639" class="coord-phone-link">+91 93915 75639</a>
+            </div>
+            <div class="coord-phone-item">
+              <span class="coord-phone-name">G. Siri Chandana</span>
+              <a href="tel:+918688807723" class="coord-phone-link">+91 86888 07723</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box glass-panel info-box--violet">
+          <span class="info-box__label">EVENT DATES</span>
+          <h3>8th &amp; 9th January 2027</h3>
+          <p class="info-box__text">
+            Two-day technical symposium hosted by the Department of Electronics &amp; Communication Engineering under STRIDES &amp; PATHUB.
+          </p>
+        </div>
+
+        <div class="info-box glass-panel info-box--gold">
+          <span class="info-box__label">VENUE</span>
+          <h3>Pragati University</h3>
+          <p class="info-box__text">
+            Pragati University, ADB Road , Surampalem , Near Peddapuram -533437 ,Kakinada District.A.P
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo-row">
+          <span class="brand-pulse brand-pulse--sm" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="20" height="20" fill="none">
+              <path
+                d="M3 18H9L12.5 8L18 28L23.5 11L27 18H33"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <div>
+            <h4>e-JIVE 2K27</h4>
+            <p>STRIDES • PATHUB • ECE</p>
+          </div>
+        </div>
+        <p class="footer__about">
+          Department of Electronics and Communication Engineering symposium celebrating technology, creativity, and innovation on January 8th &amp; 9th, 2027.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#events">e-JIVE 2K27</a></li>
+          <li><a href="#leadership">HOD</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#coordinators">Coordinators</a></li>
+          <li><a href="#contact-info">Contact &amp; Info</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h5>e-JIVE Events</h5>
+        <ul>
+          <li><a href="#events" data-open-event="conceptix">CONCEPTIX AI</a></li>
+          <li><a href="#events" data-open-event="technexus">TECHNEXUS</a></li>
+          <li><a href="#events" data-open-event="innovex">INNOVEX</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2027 Dept. of ECE. Crafted by 3rd Year ECE Team.</span>
+        <span class="mono">www.pragati.ac.in/strides2k27</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Event Details Modal -->
+  <div class="modal-backdrop" id="eventModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="event-modal glass-panel">
+      <button class="modal-close" id="closeEventModal" aria-label="Close Event Details">✕</button>
+      <div id="eventModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Poster & QR Lightbox -->
+  <div class="lightbox-backdrop" id="posterLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-topbar">
+      <span class="lightbox-title" id="lightboxTitle">Poster Preview</span>
+      <div class="lightbox-controls">
+        <button type="button" class="btn btn--glass btn--sm" id="zoomToggleBtn">🔍 Toggle 1.6x Zoom</button>
+        <button type="button" class="modal-close" id="closeLightbox" aria-label="Close Poster Lightbox">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img src="" alt="Full Resolution Event Poster" id="lightboxImg" />
+    </div>
+  </div>
+
+  <script src="assets/js/motion-bg.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/render-events.js"></script>
+  <script src="assets/js/render-contacts.js"></script>
+  <script src="assets/js/event-modal.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+  <script src="assets/js/link-popup.js"></script>
+  <script src="assets/js/countdown.js"></script>
+</body>
+</html>
