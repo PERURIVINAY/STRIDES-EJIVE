@@ -96,7 +96,7 @@ const EJIVE_DATA = {
         "Promotes teamwork, collaboration, and shared learning."
       ],
       facultyCoordinators: [
-        { name: "Dr. B.N. Srinivasa Rao", designation: "Assistant Professor" },
+        { name: "Mrs.D.V.V.Lakshmi", designation: "Assistant Professor" },
         { name: "Mr. M. Ravikumar", designation: "Assistant Professor" }
       ],
       studentCoordinators: [
