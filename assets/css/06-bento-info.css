@@ -132,47 +132,87 @@
   color: var(--text-secondary);
 }
 
-/* Coordinator Committee Section */
+/* Coordinator Committee Section (Stacked one after the other) */
 .bento-section {
   padding: 2.5rem 0 3.5rem;
 }
 
 .all-coordinators-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.4rem;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
 }
 
 .contact-card {
-  padding: 1.5rem;
+  padding: 1.75rem 2rem;
   border-top: 2px solid var(--cyan);
 }
 
 .contact-card__role {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   color: var(--gold);
-  letter-spacing: 0.06em;
-  margin-bottom: 0.75rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
   display: block;
 }
 
 .contact-person {
-  padding: 0.5rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .contact-person:last-child {
   border-bottom: none;
+  padding-bottom: 0.2rem;
+}
+
+.contact-person--with-avatar {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.coord-faculty-avatar {
+  width: 92px;
+  height: 92px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  padding: 3.5px;
+  background: linear-gradient(135deg, var(--cyan), var(--gold));
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.22);
+}
+
+.coord-faculty-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  background: #0b1120;
+}
+
+.coord-faculty-avatar__fallback {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #0b1326;
+  color: var(--cyan);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: none;
+  place-items: center;
 }
 
 .contact-person__name {
   font-weight: 700;
-  font-size: 0.96rem;
+  font-size: 1.15rem;
+  margin-bottom: 0.2rem;
 }
 
 .contact-person__sub {
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   color: var(--text-secondary);
 }
 
@@ -271,6 +311,21 @@
   .about-highlights {
     grid-template-columns: 1fr;
     gap: 1.15rem;
+  }
+
+  .contact-card {
+    padding: 1.35rem 1.2rem;
+  }
+
+  .contact-person--with-avatar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .coord-faculty-avatar {
+    width: 84px;
+    height: 84px;
   }
 
   .hod-card {

@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  // 2. Render Only Faculty & Student Coordinators in Coordinator Committee
+  // 2. Render Faculty (with larger circular photo) & Student Coordinators stacked one after another
   const allCoordsContainer = document.getElementById("allCoordinatorsGrid");
   if (allCoordsContainer && Array.isArray(EJIVE_DATA.centralCoordinators)) {
     allCoordsContainer.innerHTML = EJIVE_DATA.centralCoordinators
@@ -36,9 +36,25 @@ document.addEventListener("DOMContentLoaded", () => {
           ${group.members
             .map(
               (person) => `
-              <div class="contact-person">
-                <div class="contact-person__name">${person.name}</div>
-                <div class="contact-person__sub">${person.detail}</div>
+              <div class="contact-person ${person.photo ? "contact-person--with-avatar" : ""}">
+                ${
+                  person.photo
+                    ? `
+                  <div class="coord-faculty-avatar">
+                    <img
+                      src="${person.photo}"
+                      alt="${person.name}"
+                      onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                    />
+                    <div class="coord-faculty-avatar__fallback">${person.initials || "FC"}</div>
+                  </div>
+                `
+                    : ""
+                }
+                <div class="contact-person__info">
+                  <div class="contact-person__name">${person.name}</div>
+                  <div class="contact-person__sub">${person.detail}</div>
+                </div>
               </div>
             `
             )

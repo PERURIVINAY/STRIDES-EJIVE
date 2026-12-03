@@ -11,8 +11,18 @@ const EJIVE_DATA = {
     {
       role: "FACULTY CO-ORDINATORS (e-JIVE 2K27)",
       members: [
-        { name: "Mr. Y. Vijay Kumar", detail: "Faculty Coordinator, Dept. of ECE" },
-        { name: "Mrs. T. Subhasri", detail: "Faculty Coordinator, Dept. of ECE" }
+        {
+          name: "Mr. Y. Vijay Kumar",
+          detail: "Faculty Coordinator, Dept. of ECE",
+          photo: "assets/images/faculty-vijay-kumar.jpg",
+          initials: "VK"
+        },
+        {
+          name: "Mrs. T. Subhasri",
+          detail: "Faculty Coordinator, Dept. of ECE",
+          photo: "assets/images/faculty-subhasri.jpg",
+          initials: "TS"
+        }
       ]
     },
     {
